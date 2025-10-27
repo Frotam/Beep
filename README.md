@@ -1,5 +1,6 @@
 # Atlas CRM – Company & Employee Query Management (MERN + Realtime)
 NOTE: This is only the frontend part of the project. No backend logic (API calls or transcription) is implemented.
+Demo Link - https://youtu.be/7Nl7r5ozyEU
 
 A full‑stack app where companies register, manage employees, and track customer queries with real‑time updates. Employees resolve incoming queries; companies get a rich dashboard for insights.
 
